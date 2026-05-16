@@ -1,0 +1,12 @@
+acerola
+banana
+cachorro
+galo
+gato
+java
+javascript
+laranja
+lua
+peixe
+python
+uva
